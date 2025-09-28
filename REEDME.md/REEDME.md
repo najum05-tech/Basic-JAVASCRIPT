@@ -1,0 +1,1 @@
+I have started JAVASCRIPT FROM BIGINING.
